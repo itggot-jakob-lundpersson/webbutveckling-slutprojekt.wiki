@@ -1,3 +1,13 @@
+# 9 Maj 2019
+## Vad blev gjort?
+Jag skapade en grundläggande layout för alla sidor, mestadels med användning av flex eftersom de flesta mobilsidor består av bara en kolumn. Jag har fixat länkar från sidomenyn till övriga sidor och fixat bakgrundsskuggan samt transitions till hela menyn. Jag har även mestadels stylat huvudsidan genom att lägga in temporära bilder genom CSS background-image som senare enkelt kan ersättas av anpassade bilder.
+
+## Vad gick bra? Vad gick mindre bra?
+Jag blev klar med layouts för alla mobilsidor som följer min skiss. Jag lyckades även fixa problemen som uppstått tidigare. 
+
+## Vad ska göras nästa gång?
+Nästa gång ska jag styla klart huvudsidan samt övriga sidor och påbörja desktop-version av sidan. 
+
 # 2 Maj 2019
 ## Vad blev gjort?
 Jag skapade en grundläggande huvudsida som sedan ska stylas. Jag har även skapat en navigationsmeny som ligger i headern öppnas vid klicket av en material-icon.
