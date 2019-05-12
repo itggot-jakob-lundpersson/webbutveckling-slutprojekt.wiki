@@ -1,3 +1,15 @@
+# 12 Maj 2019
+## Vad blev gjort?
+Jag har lagt in temporära testbilder som sedan enkelt kommer kunna ersättas med riktiga bilder. Jag har även lagt till lorem ipsum där text kommer finnas. 
+
+## Vad gick bra? Vad gick mindre bra?
+Genom att använda semantiska klasser och element har jag lyckats skapa ett domträd som huvudsakligen gör det lätt att redigera sidans innehåll. Dock har jag möjligen överanvänt en scss-funktion som låter en redigera element och klasser utifrån indentering, vilket ibland gör det svårt att veta precis vad som kommer påverkas ifall något element eller klass ändras. Jag har nog även använt mig av för många div-ar.
+
+
+## Vad ska göras nästa gång?
+Infoga innehåll i mobilsidan samt anpassa sidan för desktop.
+
+
 # 9 Maj 2019
 ## Vad blev gjort?
 Jag skapade en grundläggande layout för alla sidor, mestadels med användning av flex eftersom de flesta mobilsidor består av bara en kolumn. Jag har fixat länkar från sidomenyn till övriga sidor och fixat bakgrundsskuggan samt transitions till hela menyn. Jag har även mestadels stylat huvudsidan genom att lägga in temporära bilder genom CSS background-image som senare enkelt kan ersättas av anpassade bilder.
